@@ -1,0 +1,1 @@
+"""Assessment assignments module."""

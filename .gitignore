@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local ASR model weights & caches (never commit)
+backend/data/institutions/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Python virtualenvs & test artifacts
+backend/.venv/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Node & frontend build/test artifacts
+node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+*.tsbuildinfo
+
+# Backups, database dumps, certificates & logs
+*.dump
+*.sql.gz
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.pfx
+*.p12

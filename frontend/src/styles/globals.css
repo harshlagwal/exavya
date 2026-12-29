@@ -1,0 +1,419 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+html {
+  scroll-behavior: auto;
+  text-rendering: optimizeLegibility;
+  font-synthesis-weight: none;
+}
+
+body {
+  font-family: "Google Sans", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  background-color: var(--surface-muted);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.heading-sharp {
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.font-editorial-serif {
+  font-family: "Newsreader", Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Meta/Google Primary Action Button */
+.btn-liquid-glass {
+  background: #1877f2;
+  box-shadow: 0 1px 2px rgba(24, 119, 242, 0.25);
+  border: 1px solid #1877f2;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms ease,
+    border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.btn-liquid-glass:hover:not(:disabled) {
+  background: #166fe5;
+  border-color: #166fe5;
+  box-shadow: 0 3px 10px rgba(24, 119, 242, 0.28);
+}
+
+.btn-liquid-glass:active:not(:disabled) {
+  background: #1464cc;
+  box-shadow: 0 1px 2px rgba(24, 119, 242, 0.2);
+}
+
+.btn-frosted-glass {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 1px 4px rgba(23, 43, 77, 0.05);
+  backdrop-filter: blur(4px);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms ease,
+    border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.btn-frosted-glass:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: #cbd5e1;
+}
+
+/* Black-to-Electric-Blue Liquid Canvas */
+.bg-black-blue-liquid {
+  background:
+    radial-gradient(ellipse 75% 65% at 85% 78%, rgba(37, 99, 235, 0.65) 0%, transparent 62%),
+    radial-gradient(ellipse 55% 45% at 62% 38%, rgba(56, 189, 248, 0.22) 0%, transparent 58%),
+    radial-gradient(ellipse 50% 45% at 15% 85%, rgba(20, 184, 166, 0.14) 0%, transparent 55%),
+    linear-gradient(145deg, #05070d 0%, #091022 46%, #0d1d42 100%);
+}
+
+@keyframes exavya-slide-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-fade {
+  animation: exavya-slide-fade 380ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes exavya-float-slow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: exavya-float-slow 6s ease-in-out infinite;
+}
+
+@keyframes exavya-line-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-line-fill {
+  transform-origin: left center;
+  animation: exavya-line-fill 5500ms linear forwards;
+}
+
+@keyframes exavya-star-twinkle {
+  0%,
+  100% {
+    opacity: 0.18;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.animate-star-twinkle {
+  animation: exavya-star-twinkle var(--twinkle-dur, 4.5s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+@keyframes exavya-beacon-sweep {
+  0%,
+  100% {
+    transform: rotate(-16deg);
+  }
+  50% {
+    transform: rotate(22deg);
+  }
+}
+
+.animate-beacon-sweep {
+  transform-origin: 82px 29.5px;
+  animation: exavya-beacon-sweep 9s ease-in-out infinite;
+}
+
+@keyframes exavya-robot-blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.12);
+  }
+}
+
+.animate-robot-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: exavya-robot-blink 4.8s ease-in-out infinite;
+}
+
+@keyframes exavya-core-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.animate-core-pulse {
+  animation: exavya-core-pulse 3.2s ease-in-out infinite;
+}
+
+@keyframes exavya-head-scan {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.animate-head-scan {
+  transform-origin: 64px 55px;
+  animation: exavya-head-scan 7.5s ease-in-out infinite;
+}
+
+@keyframes exavya-flow-dash {
+  from {
+    stroke-dashoffset: 68;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-flow-dash {
+  stroke-dasharray: 12 56;
+  animation: exavya-flow-dash 2.4s linear infinite;
+}
+
+@keyframes exavya-draw-line {
+  from {
+    stroke-dashoffset: 600;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw-line {
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: exavya-draw-line 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards;
+}
+
+@keyframes exavya-dot-blink {
+  0%,
+  100% {
+    opacity: 0.16;
+    transform: scale(0.84);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.16);
+  }
+}
+
+.animate-dot-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: exavya-dot-blink var(--dot-dur, 2.1s) ease-in-out var(--dot-delay, 0s) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-line-fill {
+    animation: none;
+    transform: scaleX(1);
+  }
+  .animate-star-twinkle {
+    animation: none;
+    opacity: 0.45;
+  }
+  .animate-beacon-sweep,
+  .animate-robot-blink,
+  .animate-core-pulse,
+  .animate-head-scan,
+  .animate-flow-dash,
+  .animate-draw-line,
+  .animate-dot-blink {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exavya-intro,
+  .exavya-intro.is-hidden {
+    transition: none;
+  }
+}
+
+/* Exavya Brand Intro Overlay */
+.exavya-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.45s ease;
+}
+
+.exavya-intro.is-hidden {
+  opacity: 0;
+  transform: translateY(-20px);
+  visibility: hidden;
+  pointer-events: none;
+  will-change: auto;
+}
+
+.exavya-intro-lockup {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.exavya-intro-icon {
+  width: 72px;
+  height: 72px;
+  background: #2563eb;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: exPopIn 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.ex-bar {
+  fill: #ffffff;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.ex-bar-1 {
+  animation: exBarDraw 0.36s ease 0.35s forwards;
+}
+
+.ex-bar-2 {
+  animation: exBarDraw 0.4s ease 0.5s forwards;
+}
+
+.ex-bar-3 {
+  animation: exBarDraw 0.3s ease 0.65s forwards;
+}
+
+.ex-check {
+  fill: none;
+  stroke: #14b8a6;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 12;
+  stroke-dashoffset: 12;
+  animation: exCheckDraw 0.42s ease 0.85s forwards;
+}
+
+.exavya-intro-text-mask {
+  overflow: hidden;
+}
+
+.exavya-intro-wordmark {
+  display: block;
+  font-family: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: #172b4d;
+  transform: translateX(-100%);
+  opacity: 0;
+  animation: exTextReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards;
+}
+
+@keyframes exPopIn {
+  from {
+    transform: scale(0.35);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes exBarDraw {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes exCheckDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes exTextReveal {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ============================================================
+ * Guided Setup Wizard — Smooth Card Step Transitions
+ * ============================================================ */
+@keyframes gw-card-in-next {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes gw-card-in-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.gw-enter-next {
+  animation: gw-card-in-next 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.gw-enter-prev {
+  animation: gw-card-in-prev 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gw-enter-next,
+  .gw-enter-prev {
+    animation: none;
+  }
+}

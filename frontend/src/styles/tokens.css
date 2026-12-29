@@ -1,0 +1,63 @@
+:root {
+  --brand-primary: #1877f2;
+  --brand-primary-dark: #166fe5;
+  --brand-ink: #202124;
+  --brand-teal: #1877f2;
+  --surface: #ffffff;
+  --surface-muted: #f8f9fa;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --border-subtle: #dadce0;
+  --focus-ring: #1877f2;
+  --color-success: #1e8e3e;
+  --color-warning: #b06000;
+  --color-danger: #d93025;
+}
+
+@keyframes exavya-stroke-pulse {
+  0% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes exavya-check-in {
+  0% {
+    opacity: 0;
+  }
+  65% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.exavya-loader-bar-1 {
+  animation: exavya-stroke-pulse 800ms ease-out forwards;
+}
+.exavya-loader-bar-2 {
+  animation: exavya-stroke-pulse 800ms ease-out 140ms forwards;
+}
+.exavya-loader-bar-3 {
+  animation: exavya-stroke-pulse 800ms ease-out 280ms forwards;
+}
+.exavya-loader-check {
+  animation: exavya-check-in 850ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
